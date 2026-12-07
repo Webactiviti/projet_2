@@ -1,0 +1,21 @@
+[project]
+name = "projet2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "jupyter-ai==3.0.0",
+    "jupyter-ai-magics==2.31.7",
+    "jupyter-collaboration==4.4.0",
+    "jupyterhub==5.4.6",
+    "matplotlib==3.10.9",
+    "missingno>=0.5.2",
+    "numpydoc==1.9.0",
+    "pandas==3.0.2",
+    "pycountry==26.2.16",
+    "pyjanitor>=0.32.23",
+    "seaborn>=0.13.2",
+]

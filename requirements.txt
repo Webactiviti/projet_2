@@ -1,0 +1,8 @@
+jupyter_ai==3.0.0
+jupyter_ai_magics==2.31.7
+jupyter_collaboration==4.4.0
+jupyterhub==5.4.6
+matplotlib==3.10.9
+numpydoc==1.9.0
+pandas==3.0.2
+pycountry==26.2.16
